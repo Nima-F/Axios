@@ -1,0 +1,30 @@
+*{
+    color: #000000;
+    background: linear-gradient(to left, #ff0000, rgb(255, 1, 230));
+    background-size: cover;
+}
+.Root{
+    text-align: center;
+}
+.Home{
+    text-align: center;
+    /* background: linear-gradient(to left, rgb(255, 2, 2), rgb(2, 23, 255)); */
+}
+.btn{
+    width: auto;
+    height: 150px;
+    /* background-color: aqua; */
+}
+.btn-2{
+    width: 20%;
+    height: 40%;
+}
+.vl{
+    text-align: center;
+}
+.moz{
+    background-color: aqua;
+}
+.Active{
+    color: blue;
+}
